@@ -59,6 +59,18 @@
 13.2 Create a fitness function that indicates which gladiator form the population is the most fit to try to survive the intimidation zone<br/>
 13.3 Create appropriate crossover, mutation and inversion methods to be applied to the gladiators with the most fitness<br/>
 13.4 Create a way to make a new generation based on the best gladiators in the previous generation<br/>
+***
+14.1 Create towers that have a defined range and damage to the gladiator. When the gladiator enter a tower range he receives the tower damage and lowers its resistance<br/>
+14.2 Create 3 types of towers each with different range and damage. Each iteration add three towers of random type<br/>
+14.3 Each tower will occupy a space in the game zone, making the algorithms search for a new path<br/>
+15.4 The tower can't totally block the pathfinding algorithm, the algorithm open node list cannot be empty before it reaches its destination<br/>
+***
+15.1 The gladiators can only win when they have received an n number of =damage or passed in front of a n number of towers<br/>
+***
+16.1 In each move of the gladiator all towers have to move a single space, then the algorithm has to calculate again the route with the new tower positions<br/>
+16.2 The towers cannot totally block the path, if they do thay have to make a different move<br/>
+
+
 
 
 
