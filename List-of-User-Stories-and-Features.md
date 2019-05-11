@@ -29,3 +29,5 @@
 **_15._** As an user I want the gladiators to only win if they truly survived the game zone to make for a more interesting game.
 ***
 **_16._** As an user I want that each third turn all the towers enter a constant movement mode for the duration of that turn to make the game more appealing.
+***
+**_17.** As the server I want to calculate the optimal route from point A to point B in the grid using the A* algorithm.
