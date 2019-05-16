@@ -1,0 +1,1 @@
+![](https://github.com/AlvaroVargasM/Gladiators-GBP/blob/master/WikiResources/diagram%20Gladiators%20GBP.png)
