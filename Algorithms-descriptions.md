@@ -1,4 +1,4 @@
-Genetic Algorithm
+## Genetic Algorithm
 
 Our genetic algorithm works with an array of 100 gladiators, each gladiator has 5 main attributes, 4 are characteristics used for calculating the fifth main attribute called resistance, this GA has the objective of generating gladiators with constant growth of gladiators.
 
@@ -12,7 +12,7 @@ The gladiator reproduction is made by creating bit sets of each of the 4 charact
 
 When we have the new gladiator it has a 25% chance to mutate and change one bit of the resistance to 1 and a 1% chance to invert itself and change all of its bits to the contrary state
 
-A* algorithm
+## A* algorithm
 
 The A* algorithm goes as follow. We need the x and y values in the matrix, for both the initial point (start) and the final point (finish). After these we have to calculate the neighbors for each nodes so that we can run the algorithm. After calculating the neighbors we initialized both an open list which where going to constantly iterate over, and a closed list where we put the nodes that we've already analyzed.
 
