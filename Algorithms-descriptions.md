@@ -12,13 +12,13 @@ The gladiator reproduction is made by creating bit sets of each of the 4 charact
 
 When we have the new gladiator it has a 25% chance to mutate and change one bit of the resistance to 1 and a 1% chance to invert itself and change all of its bits to the contrary state
 
-## A* algorithm
+## A* Algorithm
 
 The A* algorithm goes as follow. We need the x and y values in the matrix, for both the initial point (start) and the final point (finish). After these we have to calculate the neighbors for each nodes so that we can run the algorithm. After calculating the neighbors we initialized both an open list which where going to constantly iterate over, and a closed list where we put the nodes that we've already analyzed.
 
 We start by adding the start node neighbors to the open list. After this we analyzed each neighbors and figure out what which is the best node to go to next by calculate both, the distance between him (the neighbor being analyzed) and the distance between him and finish. We repeat this steps until either our open list is empty completely (no more nodes to analyzed) or the current node turns out to be the end and we can return out path based on the parents of each node.
-## BackTraking
-The BackTracking algorithm was thought in a recursive way.
+## Backtracking Pathfinding
+The Backtracking algorithm was thought in a recursive way.
 Its general purpose is to move to the right through a play area and then to the right, when an obstacle appears in the path, this recursively tries to skirt the tower to continue later with its right movement and downwards.
 When paths appear where you need to go back to the beginning, recursive calls are going to concern you.
 Now, the first recursive movement will be the one to the right, if there are no obstacles, when it reaches the limit value it stops and makes the sentence to the value of the next recursive call and add the path in a list with pointers type zones.
