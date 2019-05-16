@@ -11,10 +11,6 @@
 **_6._** As an user I want to have two gladiators each with a different way to reach their objective to see how using different methods compare.
 ***
 **_7._** As an user I want implement a route search algorithm based on the principle of backtracking, so that it can move through a hostile environment and have the ability to avoid obstacles for each iteration that the game has.
-* 7.1 Take two fixed route coordinates identified as start and end, the initial and final nodes where the gladiator will start the journey.
-* 7.2 Based on the area of ​​intimidation, identify the types of obstacles that may appear along the way.
-* 7.3 Identify how to mark a node as visited in the zone of intimidation for when it has to be devoured because there are towers this path.
-* 7.4 For gladiators who have gone through a selection process, they must take and try to take them safely to the lower right corner of the intimidation zone.
 
 ***
 **_8._** As a client application I want to connect to a server using the IP and port provided in the configuration.txt.
